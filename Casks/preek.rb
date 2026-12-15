@@ -1,6 +1,6 @@
 cask "preek" do
-  version "0.8.2"
-  sha256 "21a096b362b9d338c5ae5637159b76eacc97336727af87332509a3070e571e45"
+  version "0.9.0"
+  sha256 "3cd71d34c866b668ef59819cba6afca32d4a66740b7d00a9cb522a8c283c1b03"
 
   url "https://github.com/mheidinger/PReek/releases/download/v#{version}/PReek-#{version}.dmg"
   name "PReek"
